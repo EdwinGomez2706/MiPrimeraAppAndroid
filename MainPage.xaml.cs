@@ -2,14 +2,12 @@
 
 public partial class MainPage : ContentPage
 {
-	string Nombre = "";
-	public MainPage()
-	{
-		InitializeComponent();
-	}
+
+		public MainPage()=>InitializeComponent();
 
 	private void BTNSALUDAR(object? sender, EventArgs e)
 	{
+		string Nombre = NombreEntry.Text;
 		if (Nombre != "" )
 		{
 			SaludarLabel.Text = "¡Holaaa " + Nombre +"😊!";
