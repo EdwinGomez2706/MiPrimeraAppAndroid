@@ -26,6 +26,7 @@
 
             <Label
                 x:Name="SaludarLabel"
+                FontSize="16"
                 Text="" 
                 HorizontalOptions="Fill" />
         </VerticalStackLayout>
