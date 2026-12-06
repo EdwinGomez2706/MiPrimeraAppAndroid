@@ -2,22 +2,21 @@
 
 public partial class MainPage : ContentPage
 {
-	int count = 0;
-
+	string Nombre = "";
 	public MainPage()
 	{
 		InitializeComponent();
 	}
 
-	private void OnCounterClicked(object? sender, EventArgs e)
+	private void BTNSALUDAR(object? sender, EventArgs e)
 	{
-		count++;
-
-		if (count == 1)
-			CounterBtn.Text = $"Clicked {count} time";
+		if (Nombre != "" )
+		{
+			SaludarLabel.Text = "¡Holaaa " + Nombre +"😊!";
+		}
 		else
-			CounterBtn.Text = $"Clicked {count} times";
-
-		SemanticScreenReader.Announce(CounterBtn.Text);
+		{
+			SaludarLabel.Text = "¡Escribe tu nombree! 😢";
+		}
 	}
 }
